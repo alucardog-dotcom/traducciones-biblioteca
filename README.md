@@ -115,6 +115,34 @@ Los gráficos que la versión francesa ya traía en inglés: el menú del títul
 - Es la versión 0.9.0: se ha probado en emulador (el comienzo de las dos historias y sus primeros combates, menús, creación de Fantasmas y armas, guardado), pero no se ha jugado de principio a fin. Si encuentras una frase rara o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
 - La fuente pequeña de algunos datos de estado solo tiene la «á» como letra acentuada nueva, por eso se abrevia alguna palabra («Cap.»).
 
+## Tenkuu no Escaflowne — La visión de Escaflowne (PlayStation, 1997)
+
+Traducción completa al español del juego de Bandai basado en el anime: todos los diálogos de los siete capítulos, los menús y mensajes del sistema, los rótulos de capítulo, el logotipo de la pantalla de título y del vídeo de presentación, los subtítulos de los vídeos con diálogo y los créditos, con tildes, eñes y signos de apertura.
+
+**Traducción al español:** Biblioteca de traducciones, hecha con ayuda de inteligencia artificial desde el japonés, con el inglés al lado.
+
+**Agradecimientos.** Esta traducción parte de la traducción inglesa de [mtlgames (minhnhattonthat)](https://github.com/mtlgames/tenkuu-no-escaflowne-en), que publica su trabajo y sus herramientas con licencia MIT. Sin su trabajo, este juego no se podría leer en ningún idioma occidental. Si te gusta, pásate por su repositorio.
+
+### Descarga
+En [Releases](../../releases), el fichero `Tenkuu_no_Escaflowne_ES_v0.9.0.zip` (181 MB: el parche lleva los fotogramas de los vídeos con los subtítulos en español).
+
+### Cómo se aplica
+Hace falta el disco japonés normal (SLPS-01015, no la edición Genteiban) en formato Redump. El zip trae dos parches xdelta:
+- **`.cue` y dos `.bin` (Redump):** `..._Pista1.xdelta` cambia solo la pista 1 (`Tenkuu no Escaflowne (Japan) (Track 1).bin`, CRC32 A6736AA6); la pista 2 y el `.cue` sirven tal cual. Con Delta Patcher, Rom Patcher JS o `xdelta3 -d -s "Tenkuu no Escaflowne (Japan) (Track 1).bin" Tenkuu_no_Escaflowne_ES_v0.9.0_Pista1.xdelta Pista1_ES.bin`, y la pista parcheada va en lugar de la original, con el mismo nombre.
+- **Un solo `.bin` (lo que sale de un `.chd` con `chdman extractcd`, CRC32 8C2F5E22):** `..._imagen_unica.xdelta`.
+
+El `LEEME.txt` explica cada caso y trae las sumas de comprobación.
+
+### Qué queda en inglés
+«GAME OVER» y «START / LOAD / OPTION», que el juego japonés ya traía en inglés, y el nombre de la partida en la pantalla de tarjetas de memoria de la consola (la BIOS solo lo escribe en caracteres japoneses). Las voces siguen en japonés y las canciones de los vídeos no llevan subtítulos.
+
+### Problemas conocidos
+- El español es más largo que el japonés: algunas frases ocupan una página más, y las voces, que van por páginas, pueden no cuadrar del todo.
+- Es la versión 0.9.0: se ha probado en emulador (las 150 escenas del juego y unas tres horas de juego repartidas por los siete capítulos, más guardar y cargar), pero no se ha jugado de principio a fin. Si encuentras una frase rara o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
+
+### Licencia
+La traducción inglesa y las herramientas de mtlgames son MIT; su aviso va en el `LICENCIA.txt` del zip. La traducción al español se publica con la misma licencia.
+
 ## Wizardry: Labyrinth of Lost Souls (PC, Steam, 2019)
 
 Traducción completa al español del *dungeon crawler* de Acquire: eventos y diálogos del pueblo y de las mazmorras (también los Niveles Profundos), menús, combate, tiendas, objetos, bestiario, hechizos, habilidades y misiones. Es la primera traducción del juego a un idioma que no sea japonés ni inglés.
