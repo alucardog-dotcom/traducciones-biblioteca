@@ -15,7 +15,9 @@ Traducción completa al español de la aventura de SNK y Yumekobo, en sus tres d
 Sin su trabajo, este juego no se podría leer en ningún idioma occidental. Si te gusta, pásate por la página de Plissken.
 
 ### Descarga
-En [Releases](../../releases), el fichero `Athena_ES_v0.9.0.zip`.
+En [Releases](../../releases), el fichero `Athena_ES_v0.9.1.zip`.
+
+**Versión 0.9.1 (29-11-2026):** en los vídeos ya no sale una franja de colores a los lados de los subtítulos en consola o MiSTer FPGA (en los emuladores no se veía). Gracias a retiras por avisar. El parche se aplica siempre al disco original, no sobre la 0.9.0.
 
 ### Cómo se aplica
 Hacen falta los tres discos japoneses (SLPM-86185, 86186 y 86187). El zip trae tres juegos de parches; usa el de tus imágenes:
@@ -31,7 +33,7 @@ Lo que son imágenes: el menú del título, el menú de pausa (MAP, ITEMS, ESP),
 ### Problemas conocidos
 - En DuckStation, el juego se cuelga con «PGXP Geometry Correction» activado. Le pasa también al original y lo avisa Plissken.
 - Cada frase en español va en el hueco exacto de la inglesa, así que algunas son más escuetas de lo ideal.
-- Es la versión 0.9.0: se ha probado el principio de cada disco, pero no se ha jugado de principio a fin. Si encuentras una frase rara o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
+- Es la versión 0.9.1: se ha probado el principio de cada disco, pero no se ha jugado de principio a fin. Si encuentras una frase rara o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
 
 ## Boundary Gate: Daughter of Kingdom (PlayStation, 1997)
 
