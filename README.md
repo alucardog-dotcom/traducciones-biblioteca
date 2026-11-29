@@ -164,3 +164,23 @@ El logotipo del título, los créditos finales y lo que el juego trae dibujado (
 - Si Steam actualiza o verifica el juego, la traducción se quita: hay que volver a instalarla.
 - Los recuadros están hechos a la medida del inglés, así que algunos nombres van abreviados en las listas («Perg. de salto»).
 - Es la versión 0.9.1: se ha probado en el juego, pero no se ha jugado de principio a fin. Si encuentras una frase rara, un texto que se sale de su recuadro o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
+
+## Brave Story: New Traveler (PSP, 2007)
+
+Traducción completa al español del juego de rol de Game Republic basado en la novela de Miyuki Miyabe: historia y diálogos (unas 10.000 frases), nombres de personajes, lugares y zonas, menús, combate, tiendas, misiones, objetos, armas, armaduras, accesorios y recetas, habilidades, bestiario, la caza y las peleas de pinzones, la Red Pinzón y los subtítulos de las escenas, con tildes, eñes y signos de apertura dibujados en la fuente del juego.
+
+**Traducción al español:** Biblioteca de traducciones, hecha con ayuda de inteligencia artificial a partir del texto inglés oficial de Xseed.
+
+### Descarga
+En [Releases](../../releases), el fichero `Brave_Story_New_Traveler_ES_v0.9.0.zip`.
+
+### Cómo se aplica
+Hace falta la versión estadounidense (ULUS-10279) en `.iso`: `Brave Story - New Traveler (USA).iso`, CRC32 66088A80. Con Delta Patcher, Rom Patcher JS o `xdelta3 -d -s "Brave Story - New Traveler (USA).iso" Brave_Story_New_Traveler_ES_v0.9.0.xdelta "Brave Story ES.iso"`. Si la tienes en `.cso`, descomprímela antes a `.iso`; si la tienes en `.chd`, sácala con `chdman extractdvd`. El `LEEME.txt` trae las sumas de comprobación.
+
+En consola, el parche cambia `EBOOT.BIN` por el ejecutable sin cifrar del propio juego, como otras traducciones de PSP: hace falta un firmware personalizado o un cargador de ISO.
+
+### Qué queda en inglés
+Las voces, las imágenes con texto (logotipo, «PRESS START BUTTON», títulos de capítulo, rótulos dibujados del combate como «BP Boost» y las onomatopeyas) y los nombres del equipo en los créditos.
+
+### Problemas conocidos
+- Es la versión 0.9.0: se ha probado en PPSSPP (prólogo, llegada a Visión, Cueva de las Pruebas, menús y un combate), pero no se ha jugado de principio a fin ni se ha probado en una PSP de verdad. Si encuentras una frase rara, un texto cortado o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
