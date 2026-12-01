@@ -126,13 +126,13 @@ Traducción completa al español del juego de Bandai basado en el anime: todos l
 **Agradecimientos.** Esta traducción parte de la traducción inglesa de [mtlgames (minhnhattonthat)](https://github.com/mtlgames/tenkuu-no-escaflowne-en), que publica su trabajo y sus herramientas con licencia MIT. Sin su trabajo, este juego no se podría leer en ningún idioma occidental. Si te gusta, pásate por su repositorio.
 
 ### Descarga
-En [Releases](../../releases), el fichero `Tenkuu_no_Escaflowne_ES_v0.9.1.zip` (181 MB: el parche lleva los fotogramas de los vídeos con los subtítulos en español).
+En [Releases](../../releases), el fichero `Tenkuu_no_Escaflowne_ES_v0.9.2.zip` (181 MB: el parche lleva los fotogramas de los vídeos con los subtítulos en español).
 
-**Versión 0.9.1 (01-12-2026):** el círculo corta la voz que está sonando y el icono para pasar de página sale al momento. El juego no lo enseña hasta que acaba la voz, y en POPS (PS2) esperaba hasta medio minuto. Si no pulsas nada, todo va como antes. Gracias a quien lo avisó en elotrolado. El parche se aplica siempre al disco original, no sobre la 0.9.0.
+**Versión 0.9.2 (01-12-2026):** el círculo corta la voz que está sonando y el icono para pasar de página sale al momento (el juego no lo enseña hasta que acaba la voz, y en POPS de PS2 esperaba hasta medio minuto). Arregla el fallo de la 0.9.1, que para cortar la voz reiniciaba también el lector de CD, como hace el juego original cuando una voz no acaba en medio minuto, y eso dejaba mudas las voces siguientes y la pantalla en negro al empezar la persecución del dragón. Ahora el círculo corta la voz como hace el propio juego antes de empezar otra o de cargar algo del CD, y el medio minuto del original hace lo mismo. **Si tienes la 0.9.1, cámbiala por esta.** Gracias a quien lo probó y avisó en elotrolado. El parche se aplica siempre al disco original.
 
 ### Cómo se aplica
 Hace falta el disco japonés normal (SLPS-01015, no la edición Genteiban) en formato Redump. El zip trae dos parches xdelta:
-- **`.cue` y dos `.bin` (Redump):** `..._Pista1.xdelta` cambia solo la pista 1 (`Tenkuu no Escaflowne (Japan) (Track 1).bin`, CRC32 A6736AA6); la pista 2 y el `.cue` sirven tal cual. Con Delta Patcher, Rom Patcher JS o `xdelta3 -d -s "Tenkuu no Escaflowne (Japan) (Track 1).bin" Tenkuu_no_Escaflowne_ES_v0.9.1_Pista1.xdelta Pista1_ES.bin`, y la pista parcheada va en lugar de la original, con el mismo nombre.
+- **`.cue` y dos `.bin` (Redump):** `..._Pista1.xdelta` cambia solo la pista 1 (`Tenkuu no Escaflowne (Japan) (Track 1).bin`, CRC32 A6736AA6); la pista 2 y el `.cue` sirven tal cual. Con Delta Patcher, Rom Patcher JS o `xdelta3 -d -s "Tenkuu no Escaflowne (Japan) (Track 1).bin" Tenkuu_no_Escaflowne_ES_v0.9.2_Pista1.xdelta Pista1_ES.bin`, y la pista parcheada va en lugar de la original, con el mismo nombre.
 - **Un solo `.bin` (lo que sale de un `.chd` con `chdman extractcd`, CRC32 8C2F5E22):** `..._imagen_unica.xdelta`.
 
 El `LEEME.txt` explica cada caso y trae las sumas de comprobación.
@@ -142,7 +142,7 @@ El `LEEME.txt` explica cada caso y trae las sumas de comprobación.
 
 ### Problemas conocidos
 - El español es más largo que el japonés: algunas frases ocupan una página más, y las voces, que van por páginas, pueden no cuadrar del todo.
-- Es la versión 0.9.1: se ha probado en emulador (las 150 escenas del juego y unas tres horas de juego repartidas por los siete capítulos, más guardar y cargar), pero no se ha jugado de principio a fin. Si encuentras una frase rara o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
+- Es la versión 0.9.2: se ha probado en emulador (las 150 escenas del juego, unas tres horas de juego repartidas por los siete capítulos, guardar y cargar, y los cortes de voz y la persecución del dragón en dos emuladores), pero no se ha jugado de principio a fin ni se ha probado en POPS. Si encuentras una frase rara o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
 
 ### Licencia
 La traducción inglesa y las herramientas de mtlgames son MIT; su aviso va en el `LICENCIA.txt` del zip. La traducción al español se publica con la misma licencia.
