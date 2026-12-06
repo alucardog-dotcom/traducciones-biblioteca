@@ -186,3 +186,26 @@ Las voces, las imágenes con texto (logotipo, «PRESS START BUTTON», títulos d
 
 ### Problemas conocidos
 - Es la versión 0.9.0: se ha probado en PPSSPP (prólogo, llegada a Visión, Cueva de las Pruebas, menús y un combate), pero no se ha jugado de principio a fin ni se ha probado en una PSP de verdad. Si encuentras una frase rara, un texto cortado o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
+
+## just volleyball (PC, Steam, 2026)
+
+Traducción al español del juego de voleibol en línea de temkosoft: menús, tutorial, guía «cómo se juega», logros, tienda, objetos y títulos, ajustes, vestuario y estudio, y los avisos del modo en línea y del chat. Es la primera traducción del juego al español.
+
+**Traducción al español:** Biblioteca de traducciones, hecha con ayuda de inteligencia artificial a partir de los textos ingleses del juego.
+
+### Descarga
+En [Releases](../../releases), el fichero `JustVolleyball_ES_v0.9.0.zip`.
+
+### Cómo se aplica
+Hace falta el juego de Steam (AppID 5037200). Descomprime el zip, cierra el juego y ejecuta `instalar.bat`: busca la carpeta del juego en tus bibliotecas de Steam (si no la encuentra, te la pide) y pone junto a `volleyball.exe` un `override.cfg` y una carpeta `es`. Para quitarla, ejecuta `desinstalar.bat` o borra esos dos. En Linux y Steam Deck, copia a mano el contenido de la carpeta `manual`.
+
+No se modifica ningún fichero del juego: Godot lee `override.cfg` al arrancar y carga un script que cambia cada texto inglés por el español al dibujarlo. Por eso la traducción sigue puesta aunque Steam actualice el juego. El modo en línea funciona igual: solo cambia lo que ves en tu pantalla.
+
+### Qué queda en inglés
+- Los créditos.
+- Lo que escriben los jugadores (nombres de perfil, chat y textos del estudio) y los nombres de los jugadores de la CPU.
+- «reported», al pasar el ratón por la línea de tiempo de las repeticiones.
+
+### Problemas conocidos
+- El juego se actualiza a menudo: los textos nuevos o cambiados salen en inglés hasta la siguiente versión de la traducción.
+- Es la versión 0.9.0: se ha probado en el juego, pero no todo. Si encuentras una frase rara, un texto en inglés o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
