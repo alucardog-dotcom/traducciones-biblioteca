@@ -194,7 +194,7 @@ Traducción al español del juego de voleibol en línea de temkosoft: menús, tu
 **Traducción al español:** Biblioteca de traducciones, hecha con ayuda de inteligencia artificial a partir de los textos ingleses del juego.
 
 ### Descarga
-En [Releases](../../releases), el fichero `JustVolleyball_ES_v0.9.1.zip`. Está al día con la versión 1.1.4 del juego (actualización de Steam del 09-12-2026): traduce también el modo clasificatorio, chocar esos cinco, la línea de 3 m y los títulos nuevos.
+En [Releases](../../releases), el fichero `JustVolleyball_ES_v0.9.2.zip`. Está al día con la versión 1.1.5 del juego (actualización de Steam del 10-12-2026): traduce también los avisos de conexión perdida, el modo clasificatorio, chocar esos cinco, la línea de 3 m y los títulos nuevos.
 
 ### Cómo se aplica
 Hace falta el juego de Steam (AppID 5037200). Descomprime el zip, cierra el juego y ejecuta `instalar.bat`: busca la carpeta del juego en tus bibliotecas de Steam (si no la encuentra, te la pide) y pone junto a `volleyball.exe` un `override.cfg` y una carpeta `es`. Para quitarla, ejecuta `desinstalar.bat` o borra esos dos. En Linux y Steam Deck, copia a mano el contenido de la carpeta `manual`.
@@ -208,4 +208,4 @@ No se modifica ningún fichero del juego: Godot lee `override.cfg` al arrancar y
 
 ### Problemas conocidos
 - El juego se actualiza a menudo: los textos nuevos o cambiados salen en inglés hasta la siguiente versión de la traducción.
-- Es la versión 0.9.1: se ha probado en el juego, pero no todo. Si encuentras una frase rara, un texto en inglés o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
+- Es la versión 0.9.2: se ha probado en el juego, pero no todo. Si encuentras una frase rara, un texto en inglés o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
