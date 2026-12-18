@@ -209,3 +209,24 @@ No se modifica ningún fichero del juego: Godot lee `override.cfg` al arrancar y
 ### Problemas conocidos
 - El juego se actualiza a menudo: los textos nuevos o cambiados salen en inglés hasta la siguiente versión de la traducción.
 - Es la versión 0.9.2: se ha probado en el juego, pero no todo. Si encuentras una frase rara, un texto en inglés o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
+
+## Unlimited Saga (PlayStation 2, 2002)
+
+Traducción completa al español del juego de rol de Square: la historia de los siete protagonistas y todos los diálogos (unas 7.000 frases distintas), los nombres de personajes, lugares, objetos, armas, técnicas, artes, hechizos y monstruos con sus descripciones, los menús, las ayudas, las tiendas, el trueque, la herrería, el combate, las trampas y el Diario de viaje, con tildes, eñes y signos de apertura dibujados en las dos fuentes del juego. También los rótulos dibujados del título, del menú de campo y del combate.
+
+**Traducción al español:** Biblioteca de traducciones, hecha con ayuda de inteligencia artificial a partir del texto inglés oficial de Square Enix.
+
+### Descarga
+En [Releases](../../releases), el fichero `Unlimited_Saga_ES_v0.9.0.zip`.
+
+### Cómo se aplica
+Hace falta la versión estadounidense (SLUS-20678) en `.iso`: `Unlimited Saga (USA).iso`, CRC32 E3ADB160. Con Delta Patcher, xdelta UI o `xdelta3 -d -s "Unlimited Saga (USA).iso" Unlimited_Saga_ES_v0.9.0.xdelta "Unlimited Saga ES.iso"`. La imagen pesa casi 4 GB: los parcheadores del navegador suelen quedarse sin memoria. Si la tienes en `.chd`, sácala con `chdman extractdvd`. El `LEEME.txt` trae las sumas de comprobación.
+
+Las partidas de la versión inglesa (las del Diario de viaje y el guardado rápido) se cargan en la traducida y siguen en español. Los estados guardados del emulador no: arranca de cero y carga desde la tarjeta.
+
+### Qué queda en inglés
+Las pantallas de la tarjeta de memoria (LOAD, SAVE, NO DATA…), «FIGHT» sobre el retrato del turno, los iconos «Hit!» y «Miss», las letras HP y LP, los carteles dibujados en los fondos, el logotipo y los nombres del equipo en los créditos.
+
+### Problemas conocidos
+- En Estado, «Madera» se junta con los valores de dos cifras («Madera11»).
+- Es la versión 0.9.0: se ha probado unas seis horas en PCSX2 (el comienzo de los siete personajes y sus primeras aventuras), pero no se ha jugado de principio a fin ni se ha probado en una PS2 de verdad. Si encuentras una frase rara, un texto cortado o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
