@@ -230,3 +230,25 @@ Las pantallas de la tarjeta de memoria (LOAD, SAVE, NO DATA…), «FIGHT» sobre
 ### Problemas conocidos
 - En Estado, «Madera» se junta con los valores de dos cifras («Madera11»).
 - Es la versión 0.9.0: se ha probado unas seis horas en PCSX2 (el comienzo de los siete personajes y sus primeras aventuras), pero no se ha jugado de principio a fin ni se ha probado en una PS2 de verdad. Si encuentras una frase rara, un texto cortado o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
+
+## White Knuckle (PC, Steam, acceso anticipado)
+
+Traducción al español del juego de escalada y terror en primera persona de Dark Machine Games: menús, ajustes, diario, tutorial, objetos, ventajas, notas, documentos del ordenador, avisos y subtítulos. También están en español los carteles y pintadas de las paredes, las máquinas, las tarjetas de aspecto y las imágenes de los menús.
+
+**Traducción al español:** Biblioteca de traducciones, hecha con inteligencia artificial a partir de los textos ingleses del juego.
+
+### Descarga
+En [Releases](../../releases), el fichero `WhiteKnuckle_ES_v0.9.0.zip`.
+
+### Cómo se aplica
+Hace falta el juego de Steam (AppID 3195790), versión 0.71f, en Windows. Descomprime el zip, cierra el juego y ejecuta `instalar.bat`: busca la carpeta del juego en tus bibliotecas de Steam (si no la encuentra, te la pide). Para quitarla, ejecuta `desinstalar.bat`. Las partidas no se tocan.
+
+Se añaden `Managed\WKEspanol.dll` y la carpeta `Espanol` dentro de `White Knuckle_Data`, y una entrada en `ScriptingAssemblies.json` y otra en `RuntimeInitializeOnLoads.json`, de los que se guarda copia. Los textos y las imágenes se cambian en memoria; el resto de ficheros del juego queda igual.
+
+### Qué queda en inglés
+- Las voces, los nombres propios y las marcas (QuietOS, SB17, LAMBDA LABS…).
+- Algunos rótulos muy pequeños o ilegibles de las texturas.
+
+### Problemas conocidos
+- Cuando Steam actualiza el juego, puede volver al inglés: ejecuta otra vez `instalar.bat`. Lo nuevo saldrá en inglés hasta la siguiente versión de la traducción.
+- Es la versión 0.9.0: se ha probado en el juego, pero no se ha jugado una partida entera. Si encuentras una frase rara, un texto en inglés o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
