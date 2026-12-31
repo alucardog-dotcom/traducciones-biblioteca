@@ -239,8 +239,8 @@ Traducción y doblaje al español del juego de escalada y terror en primera pers
 
 ### Descarga
 En [Releases](../../releases), uno de estos dos ficheros:
-- `WhiteKnuckle_ES_v0.10.0_doblaje.zip`: textos y voces en español.
-- `WhiteKnuckle_ES_v0.10.0_solo_textos.zip`: textos en español y voces en inglés.
+- `WhiteKnuckle_ES_v0.10.1_doblaje.zip`: textos y voces en español.
+- `WhiteKnuckle_ES_v0.10.1_solo_textos.zip`: textos en español y voces en inglés.
 
 ### Cómo se aplica
 Hace falta el juego de Steam (AppID 3195790), versión 0.71f, en Windows. Descomprime el zip, cierra el juego y ejecuta `instalar.bat`: busca la carpeta del juego en tus bibliotecas de Steam (si no la encuentra, te la pide). Para quitarla, ejecuta `desinstalar.bat`. Las partidas no se tocan.
@@ -254,4 +254,4 @@ Se añaden `Managed\WKEspanol.dll` y la carpeta `Espanol` dentro de `White Knuck
 
 ### Problemas conocidos
 - Cuando Steam actualiza el juego, puede volver al inglés: ejecuta otra vez `instalar.bat`. Lo nuevo saldrá en inglés hasta la siguiente versión de la traducción.
-- Es la versión 0.10.0: se ha probado en el juego, pero no se ha jugado una partida entera. Si encuentras una frase rara, un texto en inglés o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
+- Es la versión 0.10.1: se ha probado en el juego, pero no se ha jugado una partida entera. Si encuentras una frase rara, un texto en inglés o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
