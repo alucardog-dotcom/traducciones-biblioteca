@@ -233,22 +233,25 @@ Las pantallas de la tarjeta de memoria (LOAD, SAVE, NO DATA…), «FIGHT» sobre
 
 ## White Knuckle (PC, Steam, acceso anticipado)
 
-Traducción al español del juego de escalada y terror en primera persona de Dark Machine Games: menús, ajustes, diario, tutorial, objetos, ventajas, notas, documentos del ordenador, avisos y subtítulos. También están en español los carteles y pintadas de las paredes, las máquinas, las tarjetas de aspecto y las imágenes de los menús.
+Traducción y doblaje al español del juego de escalada y terror en primera persona de Dark Machine Games: menús, ajustes, diario, tutorial, objetos, ventajas, notas, documentos del ordenador, avisos y subtítulos. También están en español los carteles y pintadas de las paredes, las máquinas, las tarjetas de aspecto y las imágenes de los menús. Desde la 0.10.0 van dobladas al castellano, con voces generadas por IA, la megafonía, los personajes, el robot Buddy, los informes, las grabaciones y los susurros (638 audios).
 
-**Traducción al español:** Biblioteca de traducciones, hecha con inteligencia artificial a partir de los textos ingleses del juego.
+**Traducción y doblaje al español:** Biblioteca de traducciones, hechos con inteligencia artificial a partir de los textos y las voces en inglés del juego. Las voces son nuevas y no imitan a los actores.
 
 ### Descarga
-En [Releases](../../releases), el fichero `WhiteKnuckle_ES_v0.9.1.zip`.
+En [Releases](../../releases), uno de estos dos ficheros:
+- `WhiteKnuckle_ES_v0.10.0_doblaje.zip`: textos y voces en español.
+- `WhiteKnuckle_ES_v0.10.0_solo_textos.zip`: textos en español y voces en inglés.
 
 ### Cómo se aplica
 Hace falta el juego de Steam (AppID 3195790), versión 0.71f, en Windows. Descomprime el zip, cierra el juego y ejecuta `instalar.bat`: busca la carpeta del juego en tus bibliotecas de Steam (si no la encuentra, te la pide). Para quitarla, ejecuta `desinstalar.bat`. Las partidas no se tocan.
 
-Se añaden `Managed\WKEspanol.dll` y la carpeta `Espanol` dentro de `White Knuckle_Data`, y una entrada en `ScriptingAssemblies.json` y otra en `RuntimeInitializeOnLoads.json`, de los que se guarda copia. Los textos y las imágenes se cambian en memoria; el resto de ficheros del juego queda igual.
+Se añaden `Managed\WKEspanol.dll` y la carpeta `Espanol` dentro de `White Knuckle_Data`, y una entrada en `ScriptingAssemblies.json` y otra en `RuntimeInitializeOnLoads.json`, de los que se guarda copia. Los textos, las imágenes y las voces se cambian en memoria; el resto de ficheros del juego queda igual.
 
 ### Qué queda en inglés
-- Las voces, los nombres propios y las marcas (QuietOS, SB17, LAMBDA LABS…).
+- Unas pocas risas, gritos y susurros que no se entienden (y todas las voces, en la descarga «solo textos»).
+- Los nombres propios y las marcas (QuietOS, SB17, LAMBDA LABS…).
 - Algunos rótulos muy pequeños o ilegibles de las texturas.
 
 ### Problemas conocidos
 - Cuando Steam actualiza el juego, puede volver al inglés: ejecuta otra vez `instalar.bat`. Lo nuevo saldrá en inglés hasta la siguiente versión de la traducción.
-- Es la versión 0.9.1: se ha probado en el juego, pero no se ha jugado una partida entera. Si encuentras una frase rara, un texto en inglés o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
+- Es la versión 0.10.0: se ha probado en el juego, pero no se ha jugado una partida entera. Si encuentras una frase rara, un texto en inglés o un fallo, abre un *issue* o escribe a contacto@bibliotecadetraducciones.com.
